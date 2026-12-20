@@ -37,7 +37,7 @@ function Home() {
       <section className="hero">
         <p className="eyebrow">Hermitage, Tennessee · 21+</p>
         <h1 className="sr-only">The Rusty Nail</h1>
-        <img className="hero-logo" src="logo.png" alt="The Rusty Nail — Nashville, TN logo" />
+        <img className="hero-logo" src="staff/IMG_1332.jpeg" alt="The Rusty Nail — Nashville, TN logo" />
         <p className="hero-sub">
           Your neighborhood bar &amp; grill — tiki bar out back, sand volleyball,
           live music, karaoke, and wings worth driving for.
@@ -244,7 +244,7 @@ export default function App() {
     <div className="site">
       <header className="site-header">
         <a className="brand" href="#/" aria-label="The Rusty Nail — home">
-          <img className="brand-logo" src="logo.png" alt="The Rusty Nail logo" />
+          <img className="brand-logo" src="staff/IMG_1332.jpeg" alt="The Rusty Nail logo" />
           <span className="brand-text">
             <span className="sr-only">The Rusty Nail</span>
             <span className="brand-sub">Bar &amp; Grill · Hermitage, TN</span>
