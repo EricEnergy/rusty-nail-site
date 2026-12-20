@@ -52,6 +52,10 @@ export const OFFERINGS = [
     text: 'Big-screen TVs for the game, pool tables for the bragging rights. Happy hour runs open to 7 PM daily.',
   },
   {
+    title: 'Dog Friendly Until 7 PM',
+    text: 'Bring your pup by during the day — dogs are welcome at the Nail until 7 PM. Cold drinks for you, good company for them.',
+  },
+  {
     title: 'Your Neighborhood Bar',
     text: 'Locally owned, 21+, room for about 185 of your closest friends — and a staff that actually learns your name.',
   },

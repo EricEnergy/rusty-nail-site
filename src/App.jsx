@@ -26,7 +26,7 @@ function HoursCard() {
           </li>
         ))}
       </ul>
-      <p className="note">Happy hour open–7 PM daily · 21+</p>
+      <p className="note">Happy hour open–7 PM daily · 21+ · 🐾 Dog friendly until 7 PM</p>
     </div>
   );
 }
