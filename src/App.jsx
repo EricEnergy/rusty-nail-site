@@ -151,7 +151,6 @@ function Staff() {
 }
 
 function Contact() {
-  const [sent, setSent] = useState(false);
   return (
     <section className="section">
       <h2>Contact Us</h2>
@@ -181,54 +180,30 @@ function Contact() {
             <p>
               Want in on a sand volleyball league (4s or 6s, weekday evenings in
               season), or planning a party, reunion, or company get-together?
-              Give us a call at <a href={BAR.phoneHref}>{BAR.phoneDisplay}</a> or
-              send a note with the form and we'll get back to you.
+              Give us a call at <a href={BAR.phoneHref}>{BAR.phoneDisplay}</a> and
+              we'll get you sorted.
             </p>
           </div>
         </div>
         <div>
-          <div className="card">
-            <h3>Send a Message</h3>
-            {sent ? (
-              <p className="prose">
-                Thanks — this form is a front-end placeholder for now, so nothing
-                was actually sent. For anything time-sensitive, call us at{' '}
-                <a href={BAR.phoneHref}>{BAR.phoneDisplay}</a>.
-              </p>
-            ) : (
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  setSent(true);
-                }}
-              >
-                <label>
-                  Your name
-                  <input required name="name" autoComplete="name" />
-                </label>
-                <label>
-                  Email or phone
-                  <input required name="contact" autoComplete="email" />
-                </label>
-                <label>
-                  What's this about?
-                  <select name="topic" defaultValue="general">
-                    <option value="general">General question</option>
-                    <option value="volleyball">Volleyball league</option>
-                    <option value="event">Private event</option>
-                    <option value="music">Booking a band / DJ</option>
-                  </select>
-                </label>
-                <label>
-                  Message
-                  <textarea required name="message" rows={5} />
-                </label>
-                <button className="btn btn-dark" type="submit">Send</button>
-                <p className="note">
-                  Placeholder form — needs email wiring (e.g. Formspree) before launch.
-                </p>
-              </form>
-            )}
+          <div className="card prose">
+            <h3>Get in Touch</h3>
+            <p>
+              Fastest way to reach us is the phone — volleyball leagues, private
+              events, booking a band, or just what's on tonight.
+            </p>
+            <p>
+              <a className="btn btn-dark" href={BAR.phoneHref}>
+                Call {BAR.phoneDisplay}
+              </a>
+            </p>
+            <p>
+              For karaoke and live-band lineups, follow{' '}
+              <a href={BAR.instagramUrl} target="_blank" rel="noreferrer">
+                {BAR.instagramHandle}
+              </a>{' '}
+              on Instagram.
+            </p>
           </div>
         </div>
       </div>
