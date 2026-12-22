@@ -1,5 +1,7 @@
 # The Rusty Nail — Hermitage, TN
 
+**Live site: https://ericenergy.github.io/rusty-nail-site/**
+
 Website for The Rusty Nail Bar & Grill, 4054 Andrew Jackson Way, Hermitage, TN 37076.
 React + Vite, hash routing (`#/`, `#/staff`, `#/contact`) so it works on GitHub Pages
 without rewrites. Design: slightly darker cream background, white cards, black text.
